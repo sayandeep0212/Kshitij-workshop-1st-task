@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayandeep Pradhan - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hidden checkbox for CSS-only Dark Mode toggle -->
+    <input type="checkbox" id="dark-mode-toggle" class="dark-mode-checkbox">
+
+    <header class="navbar">
+        <div class="logo">
+            <a href="#top">Sayandeep Pradhan</a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <label for="dark-mode-toggle" class="dark-mode-label" tabindex="0">
+                        <i class="fa fa-moon-o dark-icon"></i>
+                        <i class="fa fa-sun-o light-icon"></i>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <p class="greeting">Hello!!!</p>
+                <h1 class="name-gradient">Myself Sayandeep Pradhan</h1>
+                <h2 class="subtitle">I am currently working as a Web Developer</h2>
+                <p class="hobbies">My hobbies include coding, traveling, and cooking.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <h3>College Club's Website</h3>
+                    <p>Official Website of Adamas Game Development Club, GameLiminals</p>
+                    <a href="https://gameliminals.cycoders.in" class="btn" target="_blank">Visit Website</a>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <h3>Hackathon's Website</h3>
+                    <p>This is the vibe coding hackathon's website organized by Adamas University</p>
+                    <a href="https://vibeforge-1-0.tech" class="btn" target="_blank">Visit Website</a>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <h3>School Website</h3>
+                    <p>This is the official School website of Chandipur Camelia Public School</p>
+                    <a href="https://chandipur-camelia-publifc-school.netlify.app/" class="btn" target="_blank">Visit Website</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Get in Touch</h2>
+            <form class="contact-form" action="submit_form.php" method="post">
+                <div class="input-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name">
+                </div>
+                
+                <div class="input-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Sayandeep Pradhan. All rights reserved.</p>
+            <div class="social-links">
+                <a href="mailto:sayandeep0212@gmail.com" class="fa fa-envelope" target="_blank" aria-label="Email" title="Email"></a>
+                <a href="https://linkedin.com/in/sayandeep-pradhan-2a0405286" class="fa fa-linkedin" target="_blank" aria-label="LinkedIn" title="LinkedIn"></a>
+                <a href="https://facebook.com/Pradhansayandeep" class="fa fa-facebook-official" target="_blank" aria-label="Facebook Account" title="Facebook Account"></a>
+                <a href="https://facebook.com/SayandeepPradhanOfficial" class="fa fa-facebook-square" target="_blank" aria-label="Facebook Page" title="Facebook Page"></a>
+                <a href="https://instagram.com/deep_guitarist_17" class="fa fa-instagram" target="_blank" aria-label="Instagram" title="Instagram"></a>
+                <a href="https://x.com/sayandeep0212" class="fa fa-twitter" target="_blank" aria-label="X (Twitter)" title="X (Twitter)"></a>
+            </div>
+        </div>
+        <a href="#top" class="back-to-top">Back to Top <i class="fa fa-arrow-up"></i></a>
+    </footer>
+</body>
+</html>
